@@ -1,0 +1,20 @@
+Fender Rhodes
+
+Michael Yon
+CSCI4229/5229 Fall 2022
+
+A playable keyboard modeled after the fender rhodes
+Much of this project is based off of ex21
+
+In order to run this program: make -> ./final.(exe | o | etc.)
+
+Key bindings:
+  a - j on the home row - play white keys
+  w,e,t,y,u - play the black keys
+  arrow keys - look around the scene
+  pageUp/PageDown - zoom in and out
+  ESC - quit
+
+Compare the model to a real Fender Rhodes. I tried my best to get the proportions as close as possible.
+Take a look the specular reflections on the legs and knobs. Also look at the foam paneling on the right/back walls and how they're drawn. 
+Theres some interesting transformations performed in order to get these drawn concisely.
